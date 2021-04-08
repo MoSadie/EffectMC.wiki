@@ -1,5 +1,3 @@
-# EffectMC Effect Compendium
-
 Click the name of each effect for more information.
 
  - [Join Server](Join-Server): Connect to a specified Minecraft server when triggered.

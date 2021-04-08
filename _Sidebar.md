@@ -1,7 +1,7 @@
 ## [Setup Guide](setup-guide)
-- [Step 1](sg-Step-1)
-- [Step 2](sg-Step-2)
-- [Step 3](sg-Step-3)
+- [Step 1: Mod setup](Step-1)
+- [Step 2: Stream Deck plugin setup](Step-2)
+- [Step 3: Add Trust](Step-3)
 
 ## [Effect Compendium](effect-compendium)
 - [Join Server](join-server)
