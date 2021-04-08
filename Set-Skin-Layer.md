@@ -1,5 +1,3 @@
-# Set Skin Layer Effect
-
 ## Description
 Toggle the visibility of some or all parts of your Minecraft skin.
 

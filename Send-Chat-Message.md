@@ -1,5 +1,3 @@
-# Send Chat Message Effect
-
 ## Description
 Sends a message in chat as if you had typed it. This also works with commands, just prefix with a `/` character as normally done in the chat screen.
 

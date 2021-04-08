@@ -25,4 +25,4 @@ For a detailed page for each action, there are a group of pages [here](https://g
 
 ![https://github.com/MoSadie/EffectMC/raw/main/docs/img/join-server-in-world.gif](https://github.com/MoSadie/EffectMC/raw/main/docs/img/join-server-in-world.gif)
 
-## Next Step: [Adding Trust](Setup-Guide-Step-3)
+## Next Step: [Adding Trust](Step-3)

@@ -1,5 +1,3 @@
-# Show Action Message Effect
-
 ## Description
 Display a message on the action bar. Formatting codes using the `§` character are supported.
 

@@ -15,4 +15,4 @@ Firstly, determine what modloader you want to use. The ones supported by this mo
 2) Download the Forge version of the mod from [the release page](https://github.com/MoSadie/EffectMC/releases/latest) or from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/effectmc/files/all?filter-status=1&filter-game-version=2020709689%3A7498)
 3) Place the EffectMC mod  into your mods folder. (Usually located in your `.minecraft` folder, you may have to create the folder yourself)
 
-## Next Step: [Stream Deck Setup](Setup-Guide-Step-2)
+## Next Step: [Stream Deck Setup](Step-2)

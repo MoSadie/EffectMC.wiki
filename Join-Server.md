@@ -1,5 +1,3 @@
-# Join Server Effect
-
 ## Description
 Connect to a specified Minecraft server when triggered. The server ip does not appear on screen, and the server is not added to the server list.
 

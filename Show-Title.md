@@ -1,5 +1,3 @@
-# Show Title Effect
-
 ## Description
 Display a title and/or subtitle on screen as if using the /title command. The ability to run the /title command is not required. Formatting codes using the `§` character are supported.
 
