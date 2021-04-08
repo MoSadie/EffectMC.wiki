@@ -12,7 +12,7 @@ You can download the plugin from [the latest release](https://github.com/MoSadie
 ### Configuring the actions
 
 After dragging one of the actions to your Stream Deck, you may have a few question on how to configure the action.
-There is a detailed guide for each action [here](https://github.com/MoSadie/EffectMC/tree/main/docs) with what each configuration field means, but one is the most important: `Minecraft IP`
+There is a detailed guide for each action [here](Effect-Compendium) with what each configuration field means, but one is the most important: `Minecraft IP`
 
 `Minecraft IP` represents the Minecraft client you want to send effects to. By default the Minecraft mod uses port 3000 on your computer to listen for effects. Here are some valid options for what to put in that field:
 
@@ -21,7 +21,7 @@ There is a detailed guide for each action [here](https://github.com/MoSadie/Effe
 
 Some actions have the ability to use color formatting codes to adjust the text. You can do this using the `§` character and the [standard Minecraft formatting codes](https://minecraft.fandom.com/wiki/Formatting_codes). The actions that support this have a message telling you that they are supported.
 
-For a detailed page for each action, there are a group of pages [here](https://github.com/MoSadie/EffectMC/tree/main/docs) with example configurations and an in-game gif of the effect. (Below is an example of a gif)
+For a detailed page for each action, there are a group of pages [here](Effect-Compendium) with example configurations and an in-game gif of the effect. (Below is an example of a gif)
 
 ![https://github.com/MoSadie/EffectMC/raw/main/docs/img/join-server-in-world.gif](https://github.com/MoSadie/EffectMC/raw/main/docs/img/join-server-in-world.gif)
 
