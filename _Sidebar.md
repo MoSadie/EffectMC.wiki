@@ -1,0 +1,12 @@
+[Setup Guide](setup-guide.md)
+- [Step 1](sg-Step-1.md)
+- [Step 2](sg-Step-2.md)
+- [Step 3](sg-Step-3.md)
+
+[Effect Compendium](effect-compendium.md)
+- [Join Server](join-server.md)
+- [Show Title](show-title.md)
+- [Show Action Message](show-action-message.md)
+- [Set Skin Layer](set-skin-layer.md)
+- [Sent Chat Message](send-chat-message.md)
+- [Receive Chat Message](receive-chat-message.md)

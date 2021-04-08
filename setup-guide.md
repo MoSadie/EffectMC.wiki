@@ -5,4 +5,4 @@ This video demonstrates how to install the Minecraft mod for both Fabric and For
 
 ## Written setup guide
 
-If you prefer a written guide, start [here](setup-guides/step-1).
+If you prefer a written guide, start [here](Setup-Guide-Step-1).
