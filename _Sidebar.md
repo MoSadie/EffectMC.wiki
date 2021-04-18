@@ -10,3 +10,5 @@
 - [Set Skin Layer](set-skin-layer)
 - [Sent Chat Message](send-chat-message)
 - [Receive Chat Message](receive-chat-message)
+- [Trigger Disconnect](trigger-disconnect)
+- [Play Sound](play-sound)
