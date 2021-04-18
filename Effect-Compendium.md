@@ -6,3 +6,5 @@ Click the name of each effect for more information.
  - [Set Skin Layer](Set-Skin-Layer): Set or toggle the visibility of a section of your Minecraft skin.
  - [Sent Chat Message](Send-Chat-Message): Send a chat message. Also can execute commands.
  - [Receive Chat Message](Receive-Chat-Message): Show a message on the chat screen as if you received it.
+ - [Trigger Disconnect](Trigger-Disconnect): Trigger a disconnect with a customizable disconnection screen.
+ - [Play Sound](Play-Sound): Play a pre-configured sound with configurable options.

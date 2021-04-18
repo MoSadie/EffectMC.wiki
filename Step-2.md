@@ -21,7 +21,7 @@ There is a detailed guide for each action [here](Effect-Compendium) with what ea
 
 Some actions have the ability to use color formatting codes to adjust the text. You can do this using the `§` character and the [standard Minecraft formatting codes](https://minecraft.fandom.com/wiki/Formatting_codes). The actions that support this have a message telling you that they are supported.
 
-For a detailed page for each action, there are a group of pages [here](Effect-Compendium) with example configurations and an in-game gif of the effect. (Below is an example of a gif)
+For a detailed page for each action, there are a group of pages [here](Effect-Compendium) with example configurations and an in-game gif of the effect like the one below.
 
 ![https://github.com/MoSadie/EffectMC/raw/main/docs/img/join-server-in-world.gif](https://github.com/MoSadie/EffectMC/raw/main/docs/img/join-server-in-world.gif)
 
