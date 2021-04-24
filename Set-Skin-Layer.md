@@ -1,7 +1,7 @@
 ## Description
 Toggle the visibility of some or all parts of your Minecraft skin.
 
-There is also the option to set the visibility instead of toggleing it.
+There is also the option to set the visibility instead of toggling it.
 
 ## Configuration Options
 
