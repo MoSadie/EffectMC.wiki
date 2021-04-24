@@ -21,4 +21,4 @@ Toasts do work on other screens like the main menu. (NOTE: Quitting to menu whil
 ## In-Game Experience
 
 
-![Gif of the player staring at the sky, zoomed into the upper-right corner of the screen. Multiple toast prompts appear in the corner.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/show-title-example.gif)
+![Gif of the player staring at the sky, zoomed into the upper-right corner of the screen. Multiple toast prompts appear in the corner.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/show-toast-example.gif)
