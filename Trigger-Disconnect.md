@@ -8,8 +8,8 @@ Automatically saves the world in singleplayer and disconnects from a server in m
 
 - Title (optional): An optional title to display on the key. Customize location and font using the T icon to the right of the text box.
 - Minecraft IP (required): The address that the EffectMC mod is running on. (Example: `http://localhost:3000`)
-- Title (required): The title section of the message on the disconnection screen. To make blank place a space in the text box. Formatting codes using § work.
-- Message (required): The message section of the message on the disconnection screen. To make blank place a space in the text box. Formatting codes using § work.
+- Title (required): The title section of the message on the disconnection screen. To make blank place a space in the text box. Formatting codes using `§` work.
+- Message (required): The message section of the message on the disconnection screen. To make blank place a space in the text box. Formatting codes using `§` work.
 - Next Screen (required): Determines what screen the "Back to Server List" takes you to when clicked. Options are `Main Menu`, `Server Select`, and `World Select`.
 ## Example Configuration
 
@@ -19,7 +19,7 @@ Automatically saves the world in singleplayer and disconnects from a server in m
 
 ### In-World
 
-![Gif of the player staring at the sky. The screen suddendly goes grey, then a dirt screen saying "You've been disconnected! You pressed the button!" appears. The player clicks "Back to Server List" and are taken to the Minecraft Server List screen.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/trigger-disconnect-in-world.gif)
+![Gif of the player staring at the sky. The screen suddenly goes grey, then a dirt screen saying "You've been disconnected! You pressed the button!" appears. The player clicks "Back to Server List" and are taken to the Minecraft Server List screen.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/trigger-disconnect-in-world.gif)
 
 ### From Main Menu
 
