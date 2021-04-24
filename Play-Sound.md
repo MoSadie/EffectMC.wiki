@@ -1,6 +1,10 @@
 ## Description
 
-Play a configured sound with configured options.
+Play a sound with the ability to set options about how and where the sound is heard from.
+
+To find a sound name I would recommend using auto-complete when typing out the `/playsound` command to find the name of a sound.
+
+You can use sounds from the `minecraft` namespace as well as any other custom sounds provided by resource packs.
 
 ## Configuration Options
 
@@ -10,12 +14,12 @@ Play a configured sound with configured options.
 - Volume: The volume of the sound, from 0% to 100%. 
 - Pitch: The pitch of the sound, from 0 to 2. Default is 1.
 - Category: The Category slider to use when changing volume in-game. Does NOT have to match the sound at all. (ex. Creeper hissing in Music works just fine.)
-- Repeat: If enabled, repeats the sound until `/stopsound` command is used. (Note `/stopsound` can only be run by OPs and command blocks, so be aware. Reloging will stop the sound as well.)
+- Repeat: If enabled, repeats the sound until the [Stop Sound](Stop-Sound) effect or the `/stopsound` command is used. (Note `/stopsound` can only be run by OPs and command blocks, so be aware. Relogging will stop the sound as well.)
 - Repeat Delay: If Repeat is enabled, configures how often to start the sound. (Note: Does not stop the previous sound, will happily overlap.)
 - Attenuation Type: Configure if the sound gets quieter as the player leaves the sound's position (`Linear`), or if the sound should always stay a constant volume, no matter the distance (`None`).
 - X, Y, Z: Configure the coordinates of the sound. Can be either relative or absolute.
 - Position Type: Set if the position from X, Y, and Z is a relative or absolute position.
-- Global: If set, the position does not matter and the sound will always be heard at full volume. If this is enabled, the sound can even be heard if triggerd on a different screen, like the main menu.
+- Global: If set, the position of the player does not matter and the sound will always be heard as if standing at the origin looking north. If this is enabled, the sound can even be heard if triggered on a different screen, like the main menu.
 
 ## Example Configuration
 
