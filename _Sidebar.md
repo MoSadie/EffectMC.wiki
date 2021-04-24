@@ -12,3 +12,8 @@
 - [Receive Chat Message](receive-chat-message)
 - [Trigger Disconnect](trigger-disconnect)
 - [Play Sound](play-sound)
+- [Stop Sound](stop-sound)
+- [Show Toast](show-toast)
+
+## Misc
+- [Examples Profile](examples-profile)

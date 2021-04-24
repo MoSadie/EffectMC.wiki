@@ -8,3 +8,5 @@ Click the name of each effect for more information.
  - [Receive Chat Message](Receive-Chat-Message): Show a message on the chat screen as if you received it.
  - [Trigger Disconnect](Trigger-Disconnect): Trigger a disconnect with a customizable disconnection screen.
  - [Play Sound](Play-Sound): Play a pre-configured sound with configurable options.
+ - [Stop Sound](Stop-Sound): Stop a specific sound or stop all sounds.
+ - [Show Toast](Show-Toast): Show a toast notification on the top right of the screen with customizable text.
