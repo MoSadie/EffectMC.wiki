@@ -10,3 +10,5 @@ Click the name of each effect for more information.
  - [Play Sound](Play-Sound): Play a pre-configured sound with configurable options.
  - [Stop Sound](Stop-Sound): Stop a specific sound or stop all sounds.
  - [Show Toast](Show-Toast): Show a toast notification on the top right of the screen with customizable text.
+ - [Open Book](Open-Book): Open the book reading screen, even if not normally possible.
+ - [Narrate](Narrate): Use the in-game narrator to say anything.

@@ -14,6 +14,8 @@
 - [Play Sound](play-sound)
 - [Stop Sound](stop-sound)
 - [Show Toast](show-toast)
+- [Open Book](open-book)
+- [Narrate](narrate)
 
 ## Misc
 - [Examples Profile](examples-profile)
