@@ -27,3 +27,12 @@ There is also the option to set the visibility instead of toggling it.
 Two seperate Set Skin Layer effects are triggered in this gif to give examples of toggling all layers and hiding just the hat. After hiding the hat, the all layer toggle is triggered a few more times to demonstrate how the toggle all/all body toggles each section individually.
 
 ![Gif of the player staring at themselves. They are wearing armor as the second layer of their skin. The outer layer is toggled a few times, then just the hat is hidden. After that the outer layer is toggled again, but the hat is toggled the opposite of the other section of the skin.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/set-skin-layer-example.gif)
+
+## Advanced: HTTP Request
+
+- Method: GET
+- Endpoint: `/setskinlayervisibility`
+- Parameters:
+  - `device`: Device ID (String)
+  - `section`: The section of skin to effect. Allowed values: `all`, `all_body`, `cape`, `jacket`, `left_sleeve`, `right_sleeve`, `left_pants_leg`, `right_pants_leg`, `hat` (String)
+  - `visibility`: If present, set the visibility using a boolean (`true` or `false`). If not present, _toggle_ the visibility of the skin section.

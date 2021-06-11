@@ -19,3 +19,12 @@ A tip for those who read the wiki: An easy way to stop the narrator mid-sentence
 YouTube video:
 
 [![Youtube Video](https://img.youtube.com/vi/OLUP7PTLPMk/0.jpg)](https://www.youtube.com/watch?v=OLUP7PTLPMk "Narrator Example")
+
+## Advanced: HTTP Request Information
+
+- Method: GET
+- Endpoint: `/narrate`
+- Parameters:
+  - `device`: Device ID (String)
+  - `message`: The message for the narrate to read. (String)
+  - `interrupt`: (Optional) If this message interrupts what the narrator is saying. Allowed values: `true`, `false` (String) (defaults to false if invalid value or missing parameter)

@@ -14,7 +14,7 @@ You can use sounds from the `minecraft` namespace as well as any other custom so
 - Volume: The volume of the sound, from 0% to 100%. 
 - Pitch: The pitch of the sound, from 0 to 2. Default is 1.
 - Category: The Category slider to use when changing volume in-game. Does NOT have to match the sound at all. (ex. Creeper hissing in Music works just fine.)
-- Repeat: If enabled, repeats the sound until the [Stop Sound](Stop-Sound) effect or the `/stopsound` command is used. (Note `/stopsound` can only be run by OPs and command blocks, so be aware. Relogging will stop the sound as well.)
+- Repeat: If enabled, repeats the sound until the [Stop Sound](Stop-Sound) effect or the `/stopsound` command is used. (Note `/stopsound` can only be run by OPs and command blocks, so be aware. Relogging or muting the sound category will stop the sound as well.)
 - Repeat Delay: If Repeat is enabled, configures how often to start the sound. (Note: Does not stop the previous sound, will happily overlap.)
 - Attenuation Type: Configure if the sound gets quieter as the player leaves the sound's position (`Linear`), or if the sound should always stay a constant volume, no matter the distance (`None`).
 - X, Y, Z: Configure the coordinates of the sound. Can be either relative or absolute.
@@ -36,3 +36,22 @@ This configuration is for the Ghast ambient sound a few blocks away from the pla
 YouTube video:
 
 [![Youtube Video](https://img.youtube.com/vi/u2TL5a6DAkg/0.jpg)](https://www.youtube.com/watch?v=u2TL5a6DAkg "Play Sound Examples")
+
+## Advanced: HTTP Request Information
+
+- Method: GET
+- Endpoint: `/playsound`
+- Parameters:
+  - `device`: Device ID (String)
+  - `sound`: The resouce location of the sound to play. (String)
+  - `category`: The category to play the sound in. Accepted values: `master`, `music`, `record`, `weather`, `block`, `hostile`, `neutral`, `player`, `ambient`, `voice` (Defaults to `master` on invalid value) (String)
+  - `volume`: Accepted values: 0.0 to 1.0 (Float)
+  - `pitch`: Accepted values: 0.0 to 2.0 (Float)
+  - `repeat`: Accepted values: `true`, `false` (Defaults to `false` on invalid value) (Boolean)
+  - `repeatDelay`: (Integer)
+  - `attenuationType`: Accepted values: `none`, `linear` (String)
+  - `x`: (Integer)
+  - `y`: (Integer)
+  - `z`: (Integer)
+  - `relative`: Accepted values: `true`, `false` (Defaults to `false` on invalid value) (Boolean)
+  - `global`: Accepted values: `true`, `false` (Defaults to `false` on invalid value) (Boolean)

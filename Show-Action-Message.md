@@ -16,3 +16,11 @@ Display a message on the action bar. Formatting codes using the `§` character a
 Two seperate show action message effects are triggered in this gif to give examples of a regular message and a message using formatting codes.
 
 ![Gif of the player staring at the ground. Two messages appear on screen above their hotbor. The first says "Hello World!", the second is a multi-colored message saying "Colors work too! Others work as well: [giberish text]"](https://github.com/MoSadie/EffectMC/raw/main/docs/img/show-action-message-example.gif)
+
+## Advanced: HTTP Request
+
+- Method: GET
+- Endpoint: `/showactionmessage`
+- Parameters:
+  - `device`: Device ID (String)
+  - `message`: The message to display on the action bar. (String)

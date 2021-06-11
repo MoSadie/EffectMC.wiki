@@ -18,3 +18,14 @@ Stop a specific sound or stop all sounds. Will automatically search sound catego
 Youtube Video:
 
 [![Youtube Video](https://img.youtube.com/vi/Jtx0qMvYneY/0.jpg)](https://www.youtube.com/watch?v=Jtx0qMvYneY "Stop Sound Examples")
+
+## Advanced: HTTP Request Information
+
+An extra note on this one: While there are parameters for stopping based on category and sound, currently (as of v1.3.0) only stopping all or by sound name works. The `category` parameter can be safely ignored.
+
+- Method: GET
+- Endpoint: `/stopsound`
+- Parameters:
+  - `device`: Device ID (String)
+  - `sound`: If present, the resource location of the sound to stop. Otherwise, stops all sounds. (String)
+  - `category`: If present, the category of sound to stop/search. Otherwise stop/search all categories. Accepted values:  `master`, `music`, `record`, `weather`, `block`, `hostile`, `neutral`, `player`, `ambient`, `voice` (String)

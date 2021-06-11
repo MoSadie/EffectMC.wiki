@@ -16,3 +16,11 @@ Display a message in the chat screen, as if a player sent a message. This messag
 Two seperate send chat message effects are triggered in this gif to give examples of receive a normal chat message and a message with custom formatting.
 
 ![Gif of the player staring at a tree. An in-game message pops up, saying "Hello world!". A second colorful message pops up, saying "Colors work! Others work as well: [giberish]"](https://github.com/MoSadie/EffectMC/raw/main/docs/img/receive-chat-message-example.gif)
+
+## Advanced: HTTP Request
+
+- Method: GET
+- Endpoint: `/receivechat`
+- Parameters:
+  - `device`: Device ID (String)
+  - `message`: The message to show in chat. (String)

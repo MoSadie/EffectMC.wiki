@@ -20,3 +20,11 @@ This effect can be triggered from any screen, including the main menu.
 ## In-Game Experience
 
 ![Gif of the player staring at a forest, a book appears on screen. After reading it, the player goes to the main menu. Another book appears on screen again.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/open-book-example.gif)
+
+## Advanced: HTTP Request Information
+
+- Method: POST
+- Endpoint: `/openbook`
+- Parameters:
+  - `device`: Device ID (String)
+- Request Body: The Book JSON (as described above) (String)

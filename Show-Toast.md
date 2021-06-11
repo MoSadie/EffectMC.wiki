@@ -22,3 +22,12 @@ Toasts do work on other screens like the main menu. (NOTE: Quitting to menu whil
 
 
 ![Gif of the player staring at the sky, zoomed into the upper-right corner of the screen. Multiple toast prompts appear in the corner.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/show-toast-example.gif)
+
+## Advanced: HTTP Request Information
+
+- Method: GET
+- Endpoint: `/showtoast`
+- Parameters:
+  - `device`: Device ID (String)
+  - `title`: The title to display. (String)
+  - `subtitle`: The subtitle to display. (String)

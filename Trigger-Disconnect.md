@@ -24,3 +24,13 @@ Automatically saves the world in singleplayer and disconnects from a server in m
 ### From Main Menu
 
 ![Gif starts at the main menu. The screen goes to a dirt screen saying "You've been disconnected! You pressed the button!" appears. The player clicks "Back to Server List" and are taken to the Minecraft Server List screen."](https://github.com/MoSadie/EffectMC/raw/main/docs/img/trigger-disconnect-in-menu.gif)
+
+## Advanced: HTTP Request Information
+
+- Method: GET
+- Endpoint: `/triggerdisconnect`
+- Parameters:
+  - `device`: Device ID (String)
+  - `title`: The title to show on the disconnected screen. (String)
+  - `subtitle`: The subtitle to show on the disconnected screen. (String)
+  - `nextscreen`: The screen to go to after clicking "Back to Server List". Accepted values: `main_menu`, `server_select`, `world_select`

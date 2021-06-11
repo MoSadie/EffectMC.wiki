@@ -16,3 +16,11 @@ Sends a message in chat as if you had typed it. This also works with commands, j
 Two seperate send chat message effects are triggered in this gif to give examples of sending a chat message and executing a command.
 
 ![Gif of the player at a sign saying their username is MoSadie. Three chat message as them then appear in the game chat saying "Hello world!". The player looks to the right and finds two signs saying "Running a command from the key: /give @p diamond". The command is then run with the diamond appearing in their inventory.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/send-chat-message-example.gif)
+
+## Advanced: HTTP Request
+
+- Method: GET
+- Endpoint: `/sendchatmessage`
+- Parameters:
+  - `device`: Device ID (String)
+  - `message`: The message to send. (String)
