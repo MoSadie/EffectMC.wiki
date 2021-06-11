@@ -1,4 +1,4 @@
-So you want to trigger an effect using something other than the Stream Deck plugin? Here's how to do it!
+So you want to trigger an effect using something other than the Stream Deck plugin? Here's how to do it using HTTP requests!
 
 ## How the mod works
 
@@ -6,11 +6,11 @@ For background, I'll explain how to the mod knows to trigger an effect. The Mine
 
 For a simple example, I'll use the [Receive Chat](receive-chat-message) effect:
 
-The full url to request is `http://localhost:3000/receivechat?message=Hello&device=test`
+A full url to request coule be `http://localhost:3000/receivechat?message=Hello&device=test`
 
 Let's break it down:
 
-- The `http://localhost:3000` comes from the Stream Deck plugin's Minecraft IP field.
+- The `http://localhost:3000` is the mod's host computer and port.
 - The `/receivechat` tells the mod which effect to trigger.
 - Everything after the `?` are the parameters to pass along:
     - `message=Hello` tells the mod the message to show is `Hello`

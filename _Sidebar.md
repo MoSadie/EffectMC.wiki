@@ -19,3 +19,6 @@
 
 ## Misc
 - [Examples Profile](examples-profile)
+
+## Advanced
+- [Sending HTTP Requests](send-http-request)
