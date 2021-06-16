@@ -28,7 +28,7 @@ Two seperate Set Skin Layer effects are triggered in this gif to give examples o
 
 ![Gif of the player staring at themselves. They are wearing armor as the second layer of their skin. The outer layer is toggled a few times, then just the hat is hidden. After that the outer layer is toggled again, but the hat is toggled the opposite of the other section of the skin.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/set-skin-layer-example.gif)
 
-## Advanced: HTTP Request
+## Advanced: HTTP Request Information
 
 - Method: GET
 - Endpoint: `/setskinlayervisibility`

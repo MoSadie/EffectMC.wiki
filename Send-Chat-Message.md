@@ -17,7 +17,7 @@ Two seperate send chat message effects are triggered in this gif to give example
 
 ![Gif of the player at a sign saying their username is MoSadie. Three chat message as them then appear in the game chat saying "Hello world!". The player looks to the right and finds two signs saying "Running a command from the key: /give @p diamond". The command is then run with the diamond appearing in their inventory.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/send-chat-message-example.gif)
 
-## Advanced: HTTP Request
+## Advanced: HTTP Request Information
 
 - Method: GET
 - Endpoint: `/sendchatmessage`

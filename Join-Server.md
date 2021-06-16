@@ -23,7 +23,7 @@ Automatically saves the world in singleplayer and disconnects from a server in m
 
 ![Gif of the main menu, then jumps to the joining server screen. The player spawns in looking at a sign that says "Currently on: Multiplayer Server"](https://github.com/MoSadie/EffectMC/raw/main/docs/img/join-server-main-menu.gif)
 
-## Advanced: HTTP Request
+## Advanced: HTTP Request Information
 
 - Method: GET
 - Endpoint: `/joinserver`

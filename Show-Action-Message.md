@@ -17,7 +17,7 @@ Two seperate show action message effects are triggered in this gif to give examp
 
 ![Gif of the player staring at the ground. Two messages appear on screen above their hotbor. The first says "Hello World!", the second is a multi-colored message saying "Colors work too! Others work as well: [giberish text]"](https://github.com/MoSadie/EffectMC/raw/main/docs/img/show-action-message-example.gif)
 
-## Advanced: HTTP Request
+## Advanced: HTTP Request Information
 
 - Method: GET
 - Endpoint: `/showactionmessage`

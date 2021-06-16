@@ -17,7 +17,7 @@ Two seperate send chat message effects are triggered in this gif to give example
 
 ![Gif of the player staring at a tree. An in-game message pops up, saying "Hello world!". A second colorful message pops up, saying "Colors work! Others work as well: [giberish]"](https://github.com/MoSadie/EffectMC/raw/main/docs/img/receive-chat-message-example.gif)
 
-## Advanced: HTTP Request
+## Advanced: HTTP Request Information
 
 - Method: GET
 - Endpoint: `/receivechat`
