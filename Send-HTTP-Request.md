@@ -6,7 +6,7 @@ For background, I'll explain how to the mod knows to trigger an effect. The Mine
 
 For a simple example, I'll use the [Receive Chat](receive-chat-message) effect:
 
-A full url to request coule be `http://localhost:3000/receivechat?message=Hello&device=test`
+A full url to request could be `http://localhost:3000/receivechat?message=Hello&device=test`
 
 Let's break it down:
 
