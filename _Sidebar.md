@@ -16,6 +16,7 @@
 - [Show Toast](show-toast)
 - [Open Book](open-book)
 - [Narrate](narrate)
+- [Load World](load-world)
 
 ## Misc
 - [Examples Profile](examples-profile)

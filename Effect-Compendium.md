@@ -12,3 +12,4 @@ Click the name of each effect for more information.
  - [Show Toast](Show-Toast): Show a toast notification on the top right of the screen with customizable text.
  - [Open Book](Open-Book): Open the book reading screen, even if not normally possible.
  - [Narrate](Narrate): Use the in-game narrator to say anything.
+ - [Load World](Load-World): Load a specified Minecraft world when triggered.
