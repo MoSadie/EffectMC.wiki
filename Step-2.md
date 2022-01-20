@@ -1,7 +1,7 @@
 ## Installing the Stream Deck Plugin
 
 In order to actually trigger any effects, you need to install and setup the Stream Deck plugin.
-You can download the plugin from [the latest release](https://github.com/MoSadie/EffectMC/releases/latest). (It it the file called `io.github.mosadie.effectmc.streamDeckPlugin`)
+You can download the plugin from [the latest release](https://github.com/MoSadie/EffectMC/releases/latest). (It it the file ending in `effectmc.streamDeckPlugin`)
 
 ### Installing the plugin
 
