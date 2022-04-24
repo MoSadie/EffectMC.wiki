@@ -14,7 +14,7 @@ Let's break it down:
 - The `/receivechat` tells the mod which effect to trigger.
 - Everything after the `?` are the parameters to pass along:
     - `message=Hello` tells the mod the message to show is `Hello`
-    - `device=test` tells the mod what device ID is triggering the effect. (This is what is tracked using the `/effectmctrust` command)
+    - `device=test` tells the mod what device ID is triggering the effect. (This is what is tracked using the `/effectmc trust` command)
 
 ## How to use it
 

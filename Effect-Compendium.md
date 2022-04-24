@@ -13,3 +13,4 @@ Click the name of each effect for more information.
  - [Open Book](Open-Book): Open the book reading screen, even if not normally possible.
  - [Narrate](Narrate): Use the in-game narrator to say anything.
  - [Load World](Load-World): Load a specified Minecraft world when triggered.
+ - [Set Skin](Set-Skin): Update your current Minecraft skin.

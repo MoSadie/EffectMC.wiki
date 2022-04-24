@@ -3,7 +3,7 @@ Display the written book reading screen with whatever text is desired. Book cont
 
 To use an online book generator, copy the part of the give command that begins with `{pages:[` to the closing `}`. For example, for the command `/give @p written_book{pages:['{"text":"This is the first page"}'],title:Title,author:MoSadie}`, the part to copy is `{pages:['{"text":"This is the first page"}'],title:Title,author:MoSadie}`
 
-To use the in-game command, simply hold a signed, written book in your hand and run the command `/effectmcexportbook`. The Book JSON for that book can then be found in the log file.
+To use the in-game command, simply hold a signed, written book in your hand and run the command `/effectmc exportbook`. The Book JSON for that book can then be found in the log file.
 
 This effect can be triggered from any screen, including the main menu.
 

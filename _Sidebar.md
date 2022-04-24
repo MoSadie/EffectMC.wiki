@@ -17,6 +17,7 @@
 - [Open Book](open-book)
 - [Narrate](narrate)
 - [Load World](load-world)
+- [Set Skin](set-skin)
 
 ## Misc
 - [Examples Profile](examples-profile)

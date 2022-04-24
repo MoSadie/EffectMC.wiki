@@ -6,12 +6,11 @@ Stop a specific sound or stop all sounds. Will automatically search sound catego
 
 - Title (optional): An optional title to display on the key. Customize location and font using the T icon to the right of the text box.
 - Minecraft IP (required): The address that the EffectMC mod is running on. (Example: `http://localhost:3000`)
-- Stop Mode (required): Choose between stopping all sounds or stopping a sound based on sound name.
-- Sound: The sound of the name to stop, only required if stopping by sound name.
+- Sound: The sound of the name to stop, or `all` to stop all sounds.
 
 ## Example Configuration
 
-![Screenshot of Elgato Stream Deck software with a action title, Minecraft IP, Stop Mode, and Sound set for the Stop Sound action](https://github.com/MoSadie/EffectMC/raw/main/docs/img/stop-sound-config-example.png)
+![Screenshot of Elgato Stream Deck software with a action title, Minecraft IP, and Sound set for the Stop Sound action](https://github.com/MoSadie/EffectMC/raw/main/docs/img/stop-sound-config-example.png)
 
 ## In-Game Experience
 
@@ -27,5 +26,4 @@ An extra note on this one: While there are parameters for stopping based on cate
 - Endpoint: `/stopsound`
 - Parameters:
   - `device`: Device ID (String)
-  - `sound`: If present, the resource location of the sound to stop. Otherwise, stops all sounds. (String)
-  - `category`: If present, the category of sound to stop/search. Otherwise stop/search all categories. Accepted values:  `master`, `music`, `record`, `weather`, `block`, `hostile`, `neutral`, `player`, `ambient`, `voice` (String)
+  - `sound`: The resource location of the sound to stop. If `all`, stops all sounds instead. (String)
