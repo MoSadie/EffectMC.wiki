@@ -1,3 +1,6 @@
+## Note
+As of v2.0.0 there is now also a web page you can use to trigger effects, no Stream Deck required! You can access the page by going to `http://localhost:3000` on the computer running Minecraft, or `http://<your computer's local IP>:3000` on another device.
+
 ## Installing the Stream Deck Plugin
 
 In order to actually trigger any effects, you need to install and setup the Stream Deck plugin.
