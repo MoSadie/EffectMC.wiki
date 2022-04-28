@@ -5,7 +5,7 @@ Firstly, determine what modloader you want to use. The ones supported by this mo
 ### Fabric Setup Instructions
 
 1) Download and setup Fabric using [their instructions](https://fabricmc.net/wiki/install)
-2) Download the Fabric API from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/effectmc/fabric-api/all) for your Minecraft version. (Must be at least version 0.31.0, 1.16.5-based versions work with 1.16.4)
+2) Download the Fabric API from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/effectmc/fabric-api/all) for your Minecraft version. (Check the [release page](https://github.com/MoSadie/EffectMC/releases/latest) for recommendations on which version to download.)
 3) Download the Fabric version of the mod from [the release page](https://github.com/MoSadie/EffectMC/releases/latest) or from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/effectmc/files/all?filter-status=1&filter-game-version=2020709689%3A7499)
 4) Place both the Fabric API and the EffectMC mod into your mods folder. (Usually located in your `.minecraft` folder, you may have to create the folder yourself)
 
