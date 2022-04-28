@@ -1,6 +1,6 @@
 ## YouTube setup guide
 
-Here is a video walking through the entire setup process: https://youtu.be/l7haArORkNY
+Here is a video walking through the entire setup process: https://youtu.be/7jmJsT12mUI
 This video demonstrates how to install the Minecraft mod for both Fabric and Forge, but users only need to use one or the other.
 
 ## Written setup guide
