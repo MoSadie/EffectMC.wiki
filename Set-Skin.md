@@ -1,7 +1,7 @@
 ## Description
 Updates your Minecraft skin.
 
-NOTE: Does not automatically refresh in-game, rejoin to refresh it in-game/
+NOTE: Does not automatically refresh in-game, rejoin to refresh it in-game.
 
 ## Configuration Options
 
