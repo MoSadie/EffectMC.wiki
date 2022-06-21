@@ -18,6 +18,7 @@
 - [Narrate](narrate)
 - [Load World](load-world)
 - [Set Skin](set-skin)
+- [Open Screen](open-screen)
 
 ## Misc
 - [Examples Profile](examples-profile)

@@ -14,3 +14,4 @@ Click the name of each effect for more information.
  - [Narrate](Narrate): Use the in-game narrator to say anything.
  - [Load World](Load-World): Load a specified Minecraft world when triggered.
  - [Set Skin](Set-Skin): Update your current Minecraft skin.
+ - [Open Screen](Open-Screen): Open a specified screen when triggered.

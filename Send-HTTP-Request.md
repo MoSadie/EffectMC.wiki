@@ -18,7 +18,7 @@ Let's break it down:
 
 ## How to use it
 
-To trigger an effect, just send a requst to the right endpoint! If nothing is happening, make sure you have the device parameter set and have [trusted it](step-3). (Instead of pushing a Stream Deck button just send an HTTP request.)
+To trigger an effect, just send a request to the right endpoint! If nothing is happening, make sure you have the device parameter set and have [trusted it](step-3). (Instead of pushing a Stream Deck button just send an HTTP request.)
 
 The device ID can be any string, as long as it's constant the mod will remember.
 
