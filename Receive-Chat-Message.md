@@ -1,5 +1,7 @@
 ## Description
-Display a message in the chat screen, as if a player sent a message. This message is displayed in a similar fasion to the /tellraw command in that no player is visibly attached to the message.
+Display a message in the chat screen, as if a player sent a message. This message is displayed in a similar fashion to the /tellraw command in that no player is visibly attached to the message.
+
+Note for 1.19 and up: The received message will show up as a 'system' message and will have a grey mark next to it.
 
 ## Configuration Options
 

@@ -1,6 +1,8 @@
 ## Description
 Sends a message in chat as if you had typed it. This also works with commands, just prefix with a `/` character as normally done in the chat screen.
 
+Note for 1.19 and up: The sent message is signed as from you. If reported it will be tied to your name.
+
 ## Configuration Options
 
 - Title (optional): An optional title to display on the key. Customize location and font using the T icon to the right of the text box.
