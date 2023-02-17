@@ -27,4 +27,4 @@ After setting the skin, the player rejoins the server using the [Join Server eff
 - Parameters:
   - `device`: Device ID (String)
   - `url`: The URL of the Skin Texture. (String)
-  - `skinType`: The model to use for the skin. Allowed values: `SLIM`, `CLASSIC`. (String)
+  - `skinType`: The model to use for the skin. Accepted values: `SLIM`, `CLASSIC`. (String)

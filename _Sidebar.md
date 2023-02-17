@@ -19,6 +19,13 @@
 - [Load World](load-world)
 - [Set Skin](set-skin)
 - [Open Screen](open-screen)
+- [Set FOV](set-fov)
+- [Show Chat](show-chat)
+- [Set POV](set-pov)
+- [Set GUI Scale](set-gui-scale)
+- [Set Brightness/Gamma](set-gamma)
+- [Set Gamemode](set-gamemode)
+- [Set Render Distance](set-render-distance)
 
 ## Misc
 - [Examples Profile](examples-profile)

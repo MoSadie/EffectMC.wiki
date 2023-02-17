@@ -27,4 +27,4 @@ YouTube video:
 - Parameters:
   - `device`: Device ID (String)
   - `message`: The message for the narrate to read. (String)
-  - `interrupt`: (Optional) If this message interrupts what the narrator is saying. Allowed values: `true`, `false` (String) (defaults to false if invalid value or missing parameter)
+  - `interrupt`: (Optional) If this message interrupts what the narrator is saying. Accepted values: `true`, `false` (String) (defaults to false if invalid value or missing parameter)

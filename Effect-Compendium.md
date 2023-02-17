@@ -15,3 +15,10 @@ Click the name of each effect for more information.
  - [Load World](Load-World): Load a specified Minecraft world when triggered.
  - [Set Skin](Set-Skin): Update your current Minecraft skin.
  - [Open Screen](Open-Screen): Open a specified screen when triggered.
+ - [Set FOV](Set-FOV): Set your Field Of View (FOV).
+ - [Set POV](Set-POV): Set your Point Of View (POV).
+ - [Show Chat](Show-Chat): Set the visibility of chat.
+ - [Set GUI Scale](Set-GUI-Scale): Set the GUI scale of the game.
+ - [Set Brightness/Gamma](Set-Gamma): Set the brightness/gamma option.
+ - [Set Gamemode](Set-Gamemode): Set your gamemode.
+ - [Set Render Distance](Set-Render-Distance): Set your render distance.

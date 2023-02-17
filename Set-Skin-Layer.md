@@ -34,5 +34,5 @@ Two seperate Set Skin Layer effects are triggered in this gif to give examples o
 - Endpoint: `/setskinlayervisibility`
 - Parameters:
   - `device`: Device ID (String)
-  - `section`: The section of skin to effect. Allowed values: `ALL`, `ALL_BODY`, `CAPE`, `JACKET`, `LEFT_SLEEVE`, `RIGHT_SLEEVE`, `LEFT_PANTS_LEG`, `RIGHT_PANTS_LEG`, `HAT` (String)
-  - `visibility`: What state to set the visibility of the skin section. Allowed values: `SHOW`, `HIDE`, `TOGGLE` (String)
+  - `section`: The section of skin to effect. Accepted values: `ALL`, `ALL_BODY`, `CAPE`, `JACKET`, `LEFT_SLEEVE`, `RIGHT_SLEEVE`, `LEFT_PANTS_LEG`, `RIGHT_PANTS_LEG`, `HAT` (String)
+  - `visibility`: What state to set the visibility of the skin section. Accepted values: `SHOW`, `HIDE`, `TOGGLE` (String)

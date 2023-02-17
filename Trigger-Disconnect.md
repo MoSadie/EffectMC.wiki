@@ -23,7 +23,7 @@ Automatically saves the world in singleplayer and disconnects from a server in m
 
 ### From Main Menu
 
-![Gif starts at the main menu. The screen goes to a dirt screen saying "You've been disconnected! You pressed the button!" appears. The player clicks "Back to Server List" and are taken to the Minecraft Server List screen."](https://github.com/MoSadie/EffectMC/raw/main/docs/img/trigger-disconnect-in-menu.gif)
+![Gif starts at the main menu. The screen goes to a dirt screen saying "You've been disconnected! You pressed the button!" appears. The player clicks "Back to Server List" and are taken to the Minecraft Server List screen.](https://github.com/MoSadie/EffectMC/raw/main/docs/img/trigger-disconnect-in-menu.gif)
 
 ## Advanced: HTTP Request Information
 
