@@ -1,10 +1,14 @@
 ## Note
 As of v2.0.0 there is now also a web page you can use to trigger effects, no Stream Deck required! You can access the page by going to `http://localhost:3000` on the computer running Minecraft, or `http://<your computer's local IP>:3000` on another device.
 
+This is also compatible with Stream Deck Mobile, which is free to use with 6 buttons.
+
 ## Installing the Stream Deck Plugin
 
 In order to actually trigger any effects, you need to install and setup the Stream Deck plugin.
 You can download the plugin from [the latest release](https://github.com/MoSadie/EffectMC/releases/latest). (It it the file ending in `effectmc.streamDeckPlugin`)
+
+(WIP: I plan to submit the plugin to the Elgato Marketplace soon, which will make this a lot easier.)
 
 ### Installing the plugin
 

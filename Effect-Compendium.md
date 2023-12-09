@@ -22,3 +22,5 @@ Click the name of each effect for more information.
  - [Set Brightness/Gamma](Set-Gamma): Set the brightness/gamma option.
  - [Set Gamemode](Set-Gamemode): Set your gamemode.
  - [Set Render Distance](Set-Render-Distance): Set your render distance.
+ - [Rejoin](Rejoin): Rejoin the current server or world.
+ - [Show Item Toast](Show-Item-Toast): Show a toast notification on the top right of the screen with an item and customizable text.

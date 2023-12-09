@@ -26,6 +26,8 @@
 - [Set Brightness/Gamma](set-gamma)
 - [Set Gamemode](set-gamemode)
 - [Set Render Distance](set-render-distance)
+- [Rejoin](rejoin)
+- [Show Item Toast](show-item-toast)
 
 ## Misc
 - [Examples Profile](examples-profile)
