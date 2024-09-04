@@ -34,3 +34,5 @@
 
 ## Advanced
 - [Sending HTTP Requests](send-http-request)
+- [Streamer.bot](streamer.bot)
+- [In-Game Trigger](in-game-trigger)
