@@ -28,6 +28,7 @@
 - [Set Render Distance](set-render-distance)
 - [Rejoin](rejoin)
 - [Show Item Toast](show-item-toast)
+- [Set Volume](set-volume)
 
 ## Misc
 - [Examples Profile](examples-profile)
@@ -36,3 +37,4 @@
 - [Sending HTTP Requests](send-http-request)
 - [Streamer.bot](streamer.bot)
 - [In-Game Trigger](in-game-trigger)
+- [Trigger Command](trigger-command)

@@ -24,3 +24,4 @@ Click the name of each effect for more information.
  - [Set Render Distance](Set-Render-Distance): Set your render distance.
  - [Rejoin](Rejoin): Rejoin the current server or world.
  - [Show Item Toast](Show-Item-Toast): Show a toast notification on the top right of the screen with an item and customizable text.
+ - [Set Volume](Set-Volume): Set the volume level of a given category.
