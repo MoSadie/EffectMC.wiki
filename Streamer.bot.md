@@ -2,7 +2,11 @@
 
 EffectMC can be triggered by tools like Streamer.bot using HTTP requests. (Or may be labeled as "Fetch URL" or something similar)
 
-This is a step by step guide on how to set up Streamer.bot to trigger effects.
+
+If you're wanting a quick action to import, [click here](https://github.com/MoSadie/EffectMC/raw/refs/heads/main/docs/actions/TwitchSubExample.action) for an example you can import straight into Streamer.bot. Just open the Import menu and either paste the contents or select the file. This example action triggers on a Twitch subscription and sends a [Show Item Toast](Show-Item-Toast.md) thanking the subscriber. You can replace the action easily by changing the `effect` argument to any effect exported using the `/effectmc exporteffect` command. (It does support using %variables% but you may need to add them in after exporting the effect.)
+
+
+If you're using a different tool, or want to set up the action manually, here is a step by step guide:
 
 ## Step 1: Get the URL to fetch.
 
